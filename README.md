@@ -1,16 +1,61 @@
-## Hi there 👋
+# Eduardo Bortolotti
 
-<!--
-**edubortolotti/edubortolotti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Systems & AI Architect
 
-Here are some ideas to get you started:
+Focused on operational intelligence, distributed systems, workflow orchestration and enterprise automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I design intelligent systems capable of transforming business intent into operational execution through artificial intelligence, automation and distributed architecture.
+
+---
+
+## Core Areas
+
+- Operational AI
+- Multi-Agent Systems
+- Workflow Orchestration
+- Distributed Systems
+- Event-Driven Architecture
+- Runtime Execution Systems
+- Enterprise Automation
+- RPA Systems
+- SaaS Architecture
+
+---
+
+## Technical Stack
+
+### Backend
+Python · TypeScript · Node.js · FastAPI · Express
+
+### Frontend
+React · Next.js · TailwindCSS
+
+### Databases
+MariaDB · MySQL · PostgreSQL · SQL Server · SQLite · Redis · Cosmos DB
+
+### Infrastructure & DevOps
+Docker · Linux · Nginx · Azure · CI/CD · GitHub Actions · Azure DevOps
+
+### Architecture & Systems
+Distributed Systems · Event-Driven Architecture · Workflow Engines · Runtime Execution · Enterprise Automation · RPA
+
+Isso agora transmite:
+
+---
+
+## Architecture Vision
+
+Software is not just interface.
+
+Software is execution, orchestration, observability and operational intelligence.
+
+---
+
+## Current Focus
+
+- Operational AI
+- Intelligent automation
+- Workflow engines
+- Distributed workers
+- Agent runtime systems
+- Enterprise orchestration
