@@ -39,8 +39,6 @@ Docker · Linux · Nginx · Azure · CI/CD · GitHub Actions · Azure DevOps
 ### Architecture & Systems
 Distributed Systems · Event-Driven Architecture · Workflow Engines · Runtime Execution · Enterprise Automation · RPA
 
-Isso agora transmite:
-
 ---
 
 ## Architecture Vision
